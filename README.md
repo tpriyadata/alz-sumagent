@@ -70,7 +70,7 @@ Unit tests mock the vector store and the LLM, so they need no API keys. GitHub
 Actions runs them on every push and pull request.
 
 ## Summarizer model
-(https://huggingface.co/failsafe-ai/Alz-SumAgent)]
+[(https://huggingface.co/failsafe-ai/Alz-SumAgent)]
 — BART-large for PubMed abstract summarization.
 
 ## Stack
